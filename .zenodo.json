@@ -1,0 +1,22 @@
+{
+  "upload_type": "software",
+  "title": "prediction-time-check: test a delivered student-risk model on data cut at the prediction time",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Yasin, Husam N.",
+      "affiliation": "Dhofar University"
+    }
+  ],
+  "description": "<p>Reference tool of the paper \"Does Performance Reported by AI Coding Agents Hold at Prediction Time? A Temporal Leakage Audit of Student Dropout Prediction\" (manuscript submitted to Analytics, MDPI, 2026).</p><p>cutoff_test.py runs a delivered model as a black box on the full input and on the same input cut at the prediction time, and reports whether any prediction depends on information recorded after that time and, with outcome labels, the AUC and the at-risk students reached at a fixed contact capacity on both versions. It supports one table with a timing map (such as the UCI Predict Students' Dropout and Academic Success file) and the seven tables of the Open University Learning Analytics Dataset. The release includes the column-timing maps for both files and the request template used in the study.</p>",
+  "license": "MIT",
+  "keywords": [
+    "data leakage",
+    "prediction time",
+    "early warning systems",
+    "student dropout prediction",
+    "learning analytics",
+    "coding agents",
+    "model auditing"
+  ]
+}

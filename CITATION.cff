@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this tool, please cite the paper below."
+title: "prediction-time-check"
+version: "1.0.0"
+license: MIT
+authors:
+  - family-names: Yasin
+    given-names: Husam N.
+    affiliation: "Dhofar University"
+preferred-citation:
+  type: article
+  title: "Does Performance Reported by AI Coding Agents Hold at Prediction Time? A Temporal Leakage Audit of Student Dropout Prediction"
+  authors:
+    - family-names: Yasin
+      given-names: Husam N.
+  status: submitted
