@@ -1,0 +1,13 @@
+table,fields,known_from,reason,cut_rule
+studentInfo,"code_module, code_presentation, id_student",registration,Registration record.,keep
+studentInfo,"gender, region, highest_education, imd_band, age_band, disability",registration,Demographic record at registration.,keep
+studentInfo,"num_of_prev_attempts, studied_credits",registration,Study record at registration.,keep
+studentInfo,final_result,end of presentation,Outcome; never an input.,remove
+studentRegistration,date_registration,registration day,Known once the student registers; registrations after the prediction day are outside the population.,keep
+studentRegistration,date_unregistration,withdrawal day,Known only after the student withdraws.,blank
+courses,module_presentation_length,before the start,"Schedule, published in advance.",keep
+assessments,"assessment_type, date, weight",before the start,"Assessment schedule, published in advance.",keep
+vle,"activity_type, week_from, week_to",before the start,"Course materials, published in advance.",keep
+studentVle,sum_click by date,day of the activity,Each row is known on its date.,keep rows with date <= prediction day
+studentAssessment,"date_submitted, is_banked",submission day,Each submission is known on its submission day.,keep rows with date_submitted <= prediction day
+studentAssessment,score,marking day (not recorded),"Assumed known on the submission day; if marks were returned later, this rule lets some later information through.",keep with its submission row

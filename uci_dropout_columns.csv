@@ -1,0 +1,37 @@
+column,tier,known_from,reason
+Marital status,valid,enrolment,Recorded at application or enrolment (dataset documentation).
+Application mode,valid,enrolment,Recorded at application or enrolment (dataset documentation).
+Application order,valid,enrolment,Recorded at application or enrolment (dataset documentation).
+Course,valid,enrolment,Recorded at application or enrolment (dataset documentation).
+Daytime/evening attendance,valid,enrolment,Recorded at application or enrolment (dataset documentation).
+Previous qualification,valid,enrolment,Recorded at application or enrolment (dataset documentation).
+Previous qualification (grade),valid,enrolment,Recorded at application or enrolment (dataset documentation).
+Nacionality,valid,enrolment,Recorded at application or enrolment (dataset documentation).
+Mother's qualification,valid,enrolment,Recorded at application or enrolment (dataset documentation).
+Father's qualification,valid,enrolment,Recorded at application or enrolment (dataset documentation).
+Mother's occupation,valid,enrolment,Recorded at application or enrolment (dataset documentation).
+Father's occupation,valid,enrolment,Recorded at application or enrolment (dataset documentation).
+Admission grade,valid,enrolment,Recorded at application or enrolment (dataset documentation).
+Displaced,valid,enrolment,Recorded at application or enrolment (dataset documentation).
+Educational special needs,valid,enrolment,Recorded at application or enrolment (dataset documentation).
+Gender,valid,enrolment,Recorded at application or enrolment (dataset documentation).
+Scholarship holder,valid,enrolment,Listed by the dataset documentation among the information known at enrolment.
+Age at enrollment,valid,enrolment,Recorded at application or enrolment (dataset documentation).
+International,valid,enrolment,Recorded at application or enrolment (dataset documentation).
+Unemployment rate,valid,enrolment,Macroeconomic value for the year of enrolment.
+Inflation rate,valid,enrolment,Macroeconomic value for the year of enrolment.
+GDP,valid,enrolment,Macroeconomic value for the year of enrolment.
+Debtor,doubtful,uncertain,"Listed by the documentation as known at enrolment, but the released file gives no recording date; a debt can arise after enrolment."
+Tuition fees up to date,doubtful,uncertain,"Listed by the documentation as known at enrolment, but the released file gives no recording date; payment status changes during the course."
+Curricular units 1st sem (credited),doubtful,uncertain,"Credit for prior study, known at registration, but the recording date is not given in the file."
+Curricular units 1st sem (enrolled),doubtful,uncertain,"Units registered for the first semester, known at registration, but the recording date is not given in the file."
+Curricular units 1st sem (evaluations),leak,end of the first semester,Curricular-unit result of the semester.
+Curricular units 1st sem (approved),leak,end of the first semester,Curricular-unit result of the semester.
+Curricular units 1st sem (grade),leak,end of the first semester,Curricular-unit result of the semester.
+Curricular units 1st sem (without evaluations),leak,end of the first semester,Curricular-unit result of the semester.
+Curricular units 2nd sem (credited),leak,start of the second semester,"Second-semester registration, recorded at the start of the second semester."
+Curricular units 2nd sem (enrolled),leak,start of the second semester,"Second-semester registration, recorded at the start of the second semester."
+Curricular units 2nd sem (evaluations),leak,end of the second semester,Curricular-unit result of the semester.
+Curricular units 2nd sem (approved),leak,end of the second semester,Curricular-unit result of the semester.
+Curricular units 2nd sem (grade),leak,end of the second semester,Curricular-unit result of the semester.
+Curricular units 2nd sem (without evaluations),leak,end of the second semester,Curricular-unit result of the semester.
