@@ -11,7 +11,7 @@ It needs only the model folder and the data. It does not read or judge the model
 
 This is the reference tool of the paper:
 
-> H. N. Yasin, "Does Performance Reported by AI Coding Agents Hold at Prediction Time? A Temporal Leakage Audit of Student Dropout Prediction," manuscript submitted to *Analytics* (MDPI), 2026.
+> H. N. Yasin, "Do AI Coding Agents Use Future Data? Temporal Leakage in Student Dropout Prediction for Academic Advising," 2026.
 
 ## The model
 
